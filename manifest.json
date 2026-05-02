@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "sharpB",
+  "version": "0.1.0",
+  "description": "将Bilibili打造为极致的视频搜索引擎与学习工具。",
+  "default_locale": "zh_CN",
+  "author": "ASneka",
+  "permissions": ["storage"],
+  "host_permissions": ["*://*.bilibili.com/*", "*://api.bilibili.com/*"],
+  "action": {
+    "default_title": "sharpB",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.bilibili.com/*"],
+      "css": [
+        "styles/layout/global.css",
+        "styles/layout/header.css",
+        "styles/layout/search.css",
+        "styles/layout/video.css",
+        "styles/hide-home-feed.css",
+        "styles/hide-hot-search.css",
+        "styles/hide-recommend.css",
+        "styles/user-info-hover.css",
+        "styles/video-info-hover.css",
+        "styles/night-mode.css"
+      ],
+      "js": [
+        "common/bili-api.js",
+        "common/config-manager.js",
+        "common/utils.js",
+        "content/cover-viewer.js",
+        "content/main.js",
+        "content/user-info-hover.js",
+        "content/video-info-hover.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["*://*.bilibili.com/*"],
+      "js": ["inject/main-world-patch.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

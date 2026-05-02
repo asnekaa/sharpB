@@ -1,0 +1,15 @@
+:root.sharpb-hide-hot-search {
+  .search-panel .trending {
+    display: none !important;
+  }
+  .center-search__bar.is-focus:not(
+      :has(.search-panel .history, .search-panel .suggestions)
+    ) {
+    #nav-searchform.is-focus {
+      border-radius: 8px !important;
+    }
+    .search-panel {
+      display: none !important;
+    }
+  }
+}

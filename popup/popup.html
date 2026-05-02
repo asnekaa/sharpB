@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sharpB - B站极简优化引擎</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="top-header">
+      <div class="logo">sharpB</div>
+      <div class="master-switch-container">
+        <span class="master-label">总开关</span>
+        <label class="switch" title="一键开启/关闭所有优化功能">
+          <input type="checkbox" id="master-switch" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </header>
+    <main class="content">
+      <div class="section-title">🎨 界面与功能</div>
+      <div class="form-group">
+        <div class="inline-group">
+          <label for="night-mode-select"> Dark♂ 模式</label>
+          <select id="night-mode-select" class="sharpb-select">
+            <option value="off">关闭</option>
+            <option value="on">始终开启</option>
+            <option value="system">跟随系统</option>
+            <option value="custom">自定义时段</option>
+          </select>
+        </div>
+        <div class="input-row time-range-row" id="night-time-range">
+          <span>生效时段：</span>
+          <input type="time" id="night-start" />
+          <span class="time-sep">至</span>
+          <input type="time" id="night-end" />
+        </div>
+      </div>
+      <div class="form-group inline-group">
+        <label for="layout-opt">优化页面布局 (网格重构/去冗余)</label>
+        <label class="switch">
+          <input type="checkbox" id="layout-opt" />
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="form-group inline-group">
+        <label for="hide-hot-search">隐藏热搜排行榜</label>
+        <label class="switch">
+          <input type="checkbox" id="hide-hot-search" />
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="form-group inline-group">
+        <label for="hide-recommend">隐藏播放页右侧推荐</label>
+        <label class="switch">
+          <input type="checkbox" id="hide-recommend" />
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="form-group inline-group">
+        <label for="show-ip">显示评论 IP 属地</label>
+        <label class="switch">
+          <input type="checkbox" id="show-ip" />
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="form-group inline-group">
+        <label
+          for="show-cover-viewer"
+          class="warn-text"
+          title="高频请求可能触发 B站 API 频率限制"
+          >显示视频封面观看人数</label
+        >
+        <label class="switch">
+          <input type="checkbox" id="show-cover-viewer" />
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="section-title">🖱️ 悬浮预览</div>
+      <div class="form-group">
+        <div class="inline-group">
+          <label for="video-hover">视频信息悬浮窗 (鼠标悬停)</label>
+          <label class="switch">
+            <input type="checkbox" id="video-hover" />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div id="video-hover-sub-panel" class="sub-panel">
+          <div class="inline-group">
+            <label for="video-hover-ai" class="sub-label"
+              >显示 AI 视频总结</label
+            >
+            <label class="switch sub-switch">
+              <input type="checkbox" id="video-hover-ai" />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="inline-group" style="margin-top: 8px">
+            <label for="video-hover-reply" class="sub-label"
+              >显示热门评论</label
+            >
+            <label class="switch sub-switch">
+              <input type="checkbox" id="video-hover-reply" />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="form-group inline-group">
+        <label for="up-hover">UP主信息悬浮窗 (鼠标悬停)</label>
+        <label class="switch">
+          <input type="checkbox" id="up-hover" />
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="form-group inline-group">
+        <label for="hover-delay">悬浮窗触发延迟 (毫秒)</label>
+        <input
+          type="number"
+          id="hover-delay"
+          min="100"
+          step="100"
+          class="delay-input"
+        />
+      </div>
+    </main>
+    <script src="../common/config-manager.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

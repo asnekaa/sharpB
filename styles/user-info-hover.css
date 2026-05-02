@@ -1,0 +1,364 @@
+:root.sharpb-user-info-hover-enabled .usercard-wrap,
+:root.sharpb-user-info-hover-enabled .bili-user-profile-view,
+:root.sharpb-user-info-hover-enabled .user-profile-card,
+:root.sharpb-user-info-hover-enabled .user-card-m-exp {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+#sharpb-user-info-card {
+  position: fixed;
+  z-index: 999999;
+  width: 340px;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 12px;
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.12),
+    0 2px 8px rgba(0, 0, 0, 0.04);
+  color: #18191c;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  opacity: 0;
+  transform: translateY(10px) scale(0.98);
+  pointer-events: none;
+  user-select: text;
+  transition:
+    opacity 0.2s ease-out,
+    transform 0.35s cubic-bezier(0.34, 1.2, 0.64, 1);
+}
+
+#sharpb-user-info-card.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.sharpb-u-banner {
+  height: 85px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px 12px 0 0;
+  background-color: #e3e5e7;
+}
+
+.sharpb-u-content {
+  padding: 0 16px 16px 16px;
+}
+
+.sharpb-u-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: -20px;
+  margin-bottom: 12px;
+}
+
+.sharpb-u-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  background: #f1f2f3;
+  object-fit: cover;
+}
+
+.sharpb-u-actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.sharpb-u-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.btn-follow {
+  background: #00aeec;
+  color: #fff;
+}
+
+.btn-follow:hover {
+  background: #0098d4;
+}
+
+.btn-followed {
+  background: #e3e5e7;
+  color: #61666d;
+}
+
+.btn-followed:hover {
+  background: #d3d5d7;
+}
+
+.btn-msg {
+  background: #fff;
+  color: #61666d;
+  border: 1px solid #e3e5e7;
+}
+
+.btn-msg:hover {
+  border-color: #00aeec;
+  color: #00aeec;
+}
+
+.btn-block {
+  background: #fff;
+  color: #fb7299;
+  border: 1px solid #ffd8e8;
+}
+
+.btn-block:hover {
+  background: #fff0f6;
+}
+
+.btn-blocked {
+  background: #fb7299;
+  color: #fff;
+}
+
+.btn-disabled {
+  background: #f1f2f3;
+  color: #c0c9d4;
+  cursor: not-allowed;
+}
+
+.sharpb-u-name-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.sharpb-u-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #18191c;
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sharpb-u-sex {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.sharpb-u-level-wrap {
+  display: inline-block;
+  height: 12px;
+  width: 28px;
+  overflow: hidden;
+  position: relative;
+  vertical-align: middle;
+  margin-left: 2px;
+  transform: scale(1.1);
+  transform-origin: left center;
+}
+
+.sharpb-u-level-img {
+  position: absolute;
+  height: 132px;
+  width: 28px;
+  left: 0;
+  display: block;
+}
+
+.sharpb-u-vip {
+  font-size: 10px;
+  font-weight: bold;
+  padding: 0 4px;
+  border-radius: 4px;
+  line-height: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.sharpb-u-verify {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.sharpb-u-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.sharpb-u-stats div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  color: #9499a0;
+}
+
+.sharpb-u-stats b {
+  color: #18191c;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.sharpb-u-sign {
+  font-size: 12px;
+  color: #61666d;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  background: #f6f7f8;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.sharpb-hover-content {
+  animation: sharpb-fade-in 0.3s ease-out forwards;
+}
+
+.sharpb-skeleton {
+  background: linear-gradient(90deg, #f2f2f3 25%, #e3e5e7 37%, #f2f2f3 63%);
+  background-size: 400% 100%;
+  animation: sharpb-skeleton-loading 1.4s ease infinite;
+}
+
+.sharpb-u-skel-banner {
+  height: 85px;
+  border-radius: 12px 12px 0 0;
+}
+
+.sharpb-u-skel-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  background-color: #f1f2f3;
+}
+
+.sharpb-u-skel-btn {
+  width: 72px;
+  height: 28px;
+  border-radius: 6px;
+}
+
+.sharpb-u-skel-name {
+  height: 20px;
+  width: 120px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.sharpb-u-skel-stat {
+  height: 36px;
+  border-radius: 6px;
+}
+
+.sharpb-u-skel-verify {
+  height: 14px;
+  width: 160px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  display: none;
+}
+
+.sharpb-u-skel-verify.show {
+  display: block;
+}
+
+.sharpb-u-skel-sign {
+  height: 48px;
+  border-radius: 6px;
+  margin-top: 12px;
+}
+
+@keyframes sharpb-skeleton-loading {
+  0% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0 50%;
+  }
+}
+
+@keyframes sharpb-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+:root.sharpb-night-mode #sharpb-user-info-card {
+  background: rgba(26, 35, 44, 0.98);
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+:root.sharpb-night-mode .sharpb-u-banner {
+  background-color: #232e3b;
+}
+
+:root.sharpb-night-mode .sharpb-u-avatar {
+  border-color: #1a232c;
+  background: #232e3b;
+}
+
+:root.sharpb-night-mode .sharpb-u-name {
+  color: #e0e5ea;
+}
+
+:root.sharpb-night-mode .sharpb-u-stats b {
+  color: #e0e5ea;
+}
+
+:root.sharpb-night-mode .sharpb-u-sign {
+  background: #232e3b;
+  color: #a0abb8;
+}
+
+:root.sharpb-night-mode .btn-msg {
+  background: #1a232c;
+  border-color: #324052;
+  color: #a0abb8;
+}
+
+:root.sharpb-night-mode .btn-block {
+  background: #1a232c;
+  border-color: rgba(251, 114, 153, 0.3);
+}
+
+:root.sharpb-night-mode .btn-followed {
+  background: #232e3b;
+  color: #a0abb8;
+}
+
+:root.sharpb-night-mode .sharpb-skeleton {
+  background: linear-gradient(90deg, #232e3b 25%, #324052 37%, #232e3b 63%);
+  background-size: 400% 100%;
+}

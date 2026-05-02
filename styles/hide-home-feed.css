@@ -1,0 +1,8 @@
+:root.sharpb-hide-home-feed {
+  .bili-feed4 > main > .feed2,
+  .bili-feed4 .recommended-container_floor-aside,
+  .bili-feed4 .roll-btn,
+  .bili-feed4 .primary-btn.roll-btn {
+    display: none !important;
+  }
+}

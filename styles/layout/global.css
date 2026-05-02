@@ -1,0 +1,84 @@
+:root.sharpb-optimized-layout {
+  --Wh0_rgb: transparent !important;
+  --sharpb-bottom-bg: #f0f7fc !important;
+  --sharpb-editor-bg: #f0f7fc !important;
+  --sharpb-editor-hover-bg: #ffffff !important;
+  --sharpb-editor-focus-bg: #ffffff !important;
+  & {
+    scroll-behavior: smooth;
+  }
+  & ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+    background: transparent;
+  }
+  & ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  & ::-webkit-scrollbar-thumb {
+    background: rgba(148, 153, 160, 0.3);
+    border-radius: 4px;
+  }
+  & ::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 153, 160, 0.5);
+  }
+  &,
+  & body,
+  & #app,
+  & #all-list,
+  & .search-page-wrapper,
+  & .bili-layout,
+  & body > div:has(> .bili-feed4),
+  & .history-wrap {
+    background-color: #e4f1f9 !important;
+  }
+  .search-header,
+  .search-layout,
+  .video-list-item,
+  .bangumi-header,
+  .bangumi-media,
+  .bili-dyn-content,
+  .bili-dyn-home--member,
+  .bili-dyn-sidebar,
+  .history-wrap,
+  .history-list,
+  .plp-l,
+  .plp-r,
+  .main-container {
+    background-color: transparent !important;
+  }
+  #slide_ad,
+  #right-bottom-banner,
+  #notice,
+  #activity_vote,
+  .pop-live-small-mode,
+  #bannerAd,
+  .video-card-ad-small,
+  .video-page-game-card-small {
+    display: none !important;
+  }
+  #mirror-vdcon > div.left-container {
+    > div.act-now,
+    > div.act-end,
+    > div[class^="activity"] {
+      display: none;
+    }
+  }
+  #mirror-vdcon > div[class*="left"] {
+    > a,
+    > .ad-report,
+    > .ad-floor-exp {
+      display: none;
+    }
+  }
+  #mirror-vdcon
+    > div[class*="right"]
+    > .right-container-inner
+    > .rcmd-tab
+    > [class^="ad"] {
+    display: none;
+  }
+  .fixed-sidenav-storage div:not([class]) {
+    display: none !important;
+  }
+}

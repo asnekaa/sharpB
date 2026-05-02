@@ -1,0 +1,18 @@
+:root.sharpb-hide-recommend {
+  .bpx-player-ending-related,
+    .video-page-card-small,
+    .rec-footer,
+    .right-container .rec-list,
+    .right-container .recommend-list-v1,
+    #reco_list,
+    .rec-list.floor-single-card,
+    .right-container[class*="recommend"],
+    .right-container [class*="related-video"],
+    #bilibili-player[class*="ending-related"] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+  }
+}
